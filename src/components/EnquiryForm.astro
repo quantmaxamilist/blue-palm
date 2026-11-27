@@ -2,7 +2,7 @@
 import { properties, contact } from '../data/site';
 interface Props { kind?: 'stay' | 'landlord'; property?: string; id?: string; compact?: boolean }
 const { kind = 'stay', property, id = 'enquiry', compact = false } = Astro.props;
-const key = import.meta.env.PUBLIC_WEB3FORMS_KEY || 'YOUR_WEB3FORMS_KEY';
+const key = 'c4343737-8c08-4636-b729-08e897ecd900';
 const services = ['Guaranteed rent', 'Serviced accommodation management (15%)', 'Not sure yet'];
 const prop = properties.find((p) => p.slug === property);
 const wa = contact.whatsapp ? `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(kind === 'stay' ? `Hi Blue Palm, I'd like to check availability${prop ? ` for ${prop.name}` : ''}.` : "Hi Blue Palm, I'm a landlord and would like a rental valuation.")}` : '';
